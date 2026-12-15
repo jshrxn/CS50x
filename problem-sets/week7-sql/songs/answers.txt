@@ -1,0 +1,18 @@
+1. How would you characterize their audio aura?
+
+I would calculate the average energy, valence, and danceability of the listener’s top 100 songs.
+These values would give a general picture of their music taste: high energy suggests more intense and lively music,
+high valence indicates a generally positive or cheerful sound, and high danceability suggests music with a stronger rhythm and beat.
+Together, these averages would help describe the listener’s overall audio aura. The actual characterization would depend on the values
+obtained from the database.
+
+
+2. Why might this calculation not be representative, and how could it be improved?
+
+Averaging these three features may oversimplify the listener’s music taste. It treats every song equally,
+ignores how often each song was played, and fails to capture the variety of moods across their listening history.
+Also, a song’s musical characteristics do not necessarily reflect the listener’s actual emotions.
+
+A better approach would consider play counts, listening frequency, and changes in music preferences over time.
+It could also group songs with similar characteristics into different mood categories instead of relying on just three overall averages.
+This would provide a more accurate and nuanced picture of the listener’s audio aura.
